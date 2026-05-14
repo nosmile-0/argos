@@ -1,0 +1,24 @@
+{
+  "name": "argos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ARGOS — On-chain forensics & predictive intelligence. Powered by MiMo V2.5 Pro.",
+  "homepage": "https://github.com/nosmile-0/argos",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter @argos/lab dev",
+    "dev:landing": "pnpm --filter @argos/landing dev",
+    "build": "pnpm -r --filter='./apps/*' build",
+    "lint": "pnpm -r --filter='./apps/*' lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
