@@ -1,0 +1,26 @@
+[project]
+name = "argos-forensics"
+version = "0.1.0"
+description = "ARGOS forensic primitives — replay, decompile, graph, mempool."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+  "pydantic>=2.6.0",
+  "networkx>=3.2.1",
+  "orjson>=3.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.23.0",
+  "ruff>=0.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
