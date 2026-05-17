@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="ARGOS — On-chain forensics & predictive intelligence">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f1729"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7afcff"/>
+      <stop offset="50%" stop-color="#b482ff"/>
+      <stop offset="100%" stop-color="#ffd28a"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7afcff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7afcff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b2742" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <rect width="1200" height="240" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- left orb (the eye) -->
+  <circle cx="160" cy="120" r="120" fill="url(#orb)"/>
+  <circle cx="160" cy="120" r="46" fill="none" stroke="#7afcff" stroke-width="1.4" opacity="0.85"/>
+  <circle cx="160" cy="120" r="22" fill="#7afcff" opacity="0.9"/>
+  <circle cx="160" cy="120" r="8" fill="#070b14"/>
+
+  <!-- trace lines fanning right -->
+  <g stroke="url(#ink)" stroke-width="1.4" fill="none" opacity="0.55">
+    <path d="M 220 120 Q 360 60 540 90"/>
+    <path d="M 220 120 Q 360 100 540 120"/>
+    <path d="M 220 120 Q 360 140 540 150"/>
+    <path d="M 220 120 Q 360 180 540 180"/>
+  </g>
+  <g fill="#b482ff">
+    <circle cx="540" cy="90" r="3"/>
+    <circle cx="540" cy="120" r="3"/>
+    <circle cx="540" cy="150" r="3"/>
+    <circle cx="540" cy="180" r="3"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="600" y="118" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+        font-size="64" font-weight="800" letter-spacing="6" fill="url(#ink)">ARGOS</text>
+  <text x="601" y="156" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+        font-size="16" letter-spacing="4" fill="#9bb3d9">SEE · READ · KNOW</text>
+
+  <!-- right indicator badges -->
+  <g font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" fill="#9bb3d9">
+    <rect x="980" y="60" width="180" height="26" rx="4" fill="#0c1426" stroke="#1b2742"/>
+    <text x="992" y="77">$ argos replay 0xabc…</text>
+    <rect x="980" y="96" width="180" height="26" rx="4" fill="#0c1426" stroke="#1b2742"/>
+    <text x="992" y="113">$ argos profile 0xdef…</text>
+    <rect x="980" y="132" width="180" height="26" rx="4" fill="#0c1426" stroke="#1b2742"/>
+    <text x="992" y="149">$ argos trace 0xfeed…</text>
+    <rect x="980" y="168" width="180" height="26" rx="4" fill="#0c1426" stroke="#1b2742"/>
+    <text x="992" y="185" fill="#7afcff">[ MiMo V2.5 Pro ]</text>
+  </g>
+</svg>
