@@ -1,0 +1,23 @@
+[project]
+name = "argos-cli"
+version = "0.1.0"
+description = "ARGOS forensic CLI — replay, profile, trace from the terminal."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+  "argos-core",
+  "argos-forensics",
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+]
+
+[project.scripts]
+argos = "argos_cli.__main__:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
