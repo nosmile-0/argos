@@ -16,7 +16,8 @@ import {
   Search,
   ShieldAlert,
   Telescope,
-  Waves
+  Waves,
+  type LucideIcon
 } from "lucide-react";
 
 export type Capability =
@@ -36,7 +37,7 @@ export type SurfaceMeta = {
   href: string;
   label: string;
   blurb: string;
-  icon: React.ComponentType<{ className?: string; size?: number }>;
+  icon: LucideIcon;
   modelHint: "Pro" | "Flash" | "Omni";
   inputLabel: string;
   inputPlaceholder: string;

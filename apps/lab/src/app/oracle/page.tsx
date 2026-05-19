@@ -1,13 +1,11 @@
 import { Sidebar } from "@/components/sidebar";
 import { SurfaceShell } from "@/components/surface-shell";
-import { SURFACES } from "@/lib/surfaces";
 
 export default function Page() {
-  const meta = SURFACES[9];
   return (
     <div className="flex">
       <Sidebar />
-      <SurfaceShell meta={meta} defaultSubject="0x5678..." />
+      <SurfaceShell capabilityKey="risk_oracle" defaultSubject="0x5678..." />
     </div>
   );
 }

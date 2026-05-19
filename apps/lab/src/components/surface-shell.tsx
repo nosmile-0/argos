@@ -1,11 +1,18 @@
 "use client";
 
 import { useState } from "react";
-import type { SurfaceMeta } from "@/lib/surfaces";
+import { SURFACES, type Capability, type SurfaceMeta } from "@/lib/surfaces";
 import { useRun } from "@/lib/use-run";
 import { Play, Hash, BadgeCheck, AlertCircle, Cpu, Zap } from "lucide-react";
 
-export function SurfaceShell({ meta, defaultSubject }: { meta: SurfaceMeta; defaultSubject: string }) {
+export function SurfaceShell({
+  capabilityKey,
+  defaultSubject
+}: {
+  capabilityKey: Capability;
+  defaultSubject: string;
+}) {
+  const meta = SURFACES.find((s) => s.key === capabilityKey) as SurfaceMeta;
   const [subject, setSubject] = useState(defaultSubject);
   const [chain, setChain] = useState("ethereum");
   const run = useRun(meta.key);
