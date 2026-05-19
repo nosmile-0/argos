@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #070b14; color: #e6edf6; }
+::selection { background: rgba(122, 252, 255, 0.25); }
+
+.gridline {
+  background-image: linear-gradient(rgba(27, 39, 66, 0.6) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 39, 66, 0.6) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.term { font-family: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace; }
+
+.glow {
+  background: radial-gradient(circle at 30% 30%, rgba(122, 252, 255, 0.15), transparent 60%),
+    radial-gradient(circle at 70% 70%, rgba(180, 130, 255, 0.12), transparent 60%);
+}
