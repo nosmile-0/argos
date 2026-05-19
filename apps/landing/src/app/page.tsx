@@ -28,7 +28,7 @@ export default function Landing() {
         <div className="flex items-center gap-3 text-xs font-mono text-text-dim">
           <Link href="/manifesto" className="hover:text-argos-cyan">manifesto</Link>
           <Link href="/protocol" className="hover:text-argos-cyan">protocol</Link>
-          <a href="https://github.com/nosmile-0/argos" className="hover:text-argos-cyan">github</a>
+          <a href="https://github.com/argoswork-lab/argos" className="hover:text-argos-cyan">github</a>
           <a
             href="https://argos-lab.vercel.app"
             className="ml-3 inline-flex items-center gap-1 px-3 py-1.5 rounded border border-argos-cyan/40 text-argos-cyan hover:bg-argos-cyan/10"
@@ -63,7 +63,7 @@ export default function Landing() {
             launch the lab <ArrowRight size={16} />
           </a>
           <a
-            href="https://github.com/nosmile-0/argos"
+            href="https://github.com/argoswork-lab/argos"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-ink-600 text-text-dim hover:border-argos-cyan/40 hover:text-argos-cyan"
           >
             read the source
@@ -166,7 +166,7 @@ export default function Landing() {
             <span className="text-text-mute">— forensic agent runtime</span>
           </div>
           <div className="flex items-center gap-4">
-            <a href="https://github.com/nosmile-0/argos" className="hover:text-argos-cyan">github</a>
+            <a href="https://github.com/argoswork-lab/argos" className="hover:text-argos-cyan">github</a>
             <Link href="/manifesto" className="hover:text-argos-cyan">manifesto</Link>
             <Link href="/protocol" className="hover:text-argos-cyan">protocol</Link>
           </div>

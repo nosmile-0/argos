@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nosmile-0/argos/main/docs/assets/banner.svg" alt="ARGOS" width="100%" />
+<img src="https://raw.githubusercontent.com/argoswork-lab/argos/main/docs/assets/banner.svg" alt="ARGOS" width="100%" />
 
 # ARGOS
 
@@ -8,7 +8,7 @@
 
 **On-chain forensics · Predictive intelligence · Powered by MiMo V2.5 Pro**
 
-[![CI](https://github.com/nosmile-0/argos/actions/workflows/ci.yml/badge.svg)](https://github.com/nosmile-0/argos/actions/workflows/ci.yml)
+[![CI](https://github.com/argoswork-lab/argos/actions/workflows/ci.yml/badge.svg)](https://github.com/argoswork-lab/argos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7afcff.svg)](LICENSE)
 [![Powered by MiMo](https://img.shields.io/badge/Powered_by-MiMo_V2.5_Pro-b482ff.svg)](https://xiaomi.com/mimo)
 [![Built for MiMo 100T](https://img.shields.io/badge/Built_for-MiMo_100T-ffd28a.svg)](https://xiaomi.com/mimo)
@@ -173,7 +173,7 @@ The agent **cannot emit a finding without a sealed bundle**. The lab refuses to 
 
 ```bash
 # Clone
-git clone https://github.com/nosmile-0/argos
+git clone https://github.com/argoswork-lab/argos
 cd argos
 
 # Install

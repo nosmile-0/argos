@@ -70,7 +70,7 @@ Every MiMo call is structured: the agent emits typed tool calls, the tools retur
 
 ## Links
 
-- Code: https://github.com/nosmile-0/argos
+- Code: https://github.com/argoswork-lab/argos
 - Lab: https://argos-lab.vercel.app
 - Landing: https://argos-eng.vercel.app
 - Architecture: [docs/ARCHITECTURE.md](./ARCHITECTURE.md)

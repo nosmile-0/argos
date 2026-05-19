@@ -23,7 +23,7 @@ docs/                ARCHITECTURE, MIMO_SUBMISSION, this file
 ## Dev setup
 
 ```bash
-git clone https://github.com/nosmile-0/argos
+git clone https://github.com/argoswork-lab/argos
 cd argos
 pnpm install
 pip install -e packages/core packages/forensics apps/cli

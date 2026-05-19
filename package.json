@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "ARGOS — On-chain forensics & predictive intelligence. Powered by MiMo V2.5 Pro.",
-  "homepage": "https://github.com/nosmile-0/argos",
+  "homepage": "https://github.com/argoswork-lab/argos",
   "license": "MIT",
   "workspaces": [
     "apps/*",
