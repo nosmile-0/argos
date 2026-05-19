@@ -62,3 +62,4 @@ yarn-error.log*
 # evidence bundles (local-only, never committed)
 evidence/
 *.evidence.json
+scripts/
